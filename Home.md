@@ -1,4 +1,5 @@
 Here includes some useful standards and regulations related to medical device.
+Reserved for further website construction use, now you can use GitHub Wiki to find standards you want directly.
 
 # HIGHLIGHTED
 Highlighted documents, please refer here [Highlighted](https://github.com/DIJUNLIAO/RykLiaoStandardPool.github.io/wiki/Highlighted)
