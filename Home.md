@@ -2,7 +2,7 @@
 Here includes some useful standards and regulations related to medical device.
 
 ## HIGHLIGHTED
-Comming soon...
+[Highlighted documents, please refer here](https://github.com/DIJUNLIAO/RykLiaoStandardPool.github.io/wiki/Highlighted)
 
 ## GUIDANCE
 For guidance from regulation authorties/or orgnizations, please reference here:
