@@ -5,7 +5,7 @@ Highlighted documents, please refer here [Highlighted](https://github.com/DIJUNL
 
 # GUIDANCE
 For guidance from regulation authorties/or orgnizations, please reference here:
-[Guidances](https://github.com/DIJUNLIAO/RykLiaoStandardPool.github.io/blob/main/Guidances/GuidanceGuide.md)
+[Guidances](https://github.com/DIJUNLIAO/RykLiaoStandardPool.github.io/wiki/Guidances)
 
 # STANDARDS
 For standards from orgnizations, please reference here:
