@@ -1,2 +1,2 @@
-_Home
-_Highlighted
+* Home
+* Highlighted
